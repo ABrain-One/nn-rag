@@ -4,7 +4,7 @@ short alias  <a href='https://pypi.python.org/pypi/lrag'>lrag</a></sub><br/><br/
 
 <img src='https://abrain.one/img/nnrag-logo.png' width='50%'/>
 
-The original version of the NN RAG project was created by <strong>Waleed Khalid</strong> at the Computer Vision Laboratory, University of Würzburg, Germany.
+The original version of the NN RAG project was created by <strong>Waleed Khalid</strong> at the Computer Vision Laboratory, University of Würzburg, Germany, under the supervision and technical guidance of Dr. D. Ignatov, whose foundational work established the basis for the project.
 
 <h3>📖 Overview</h3>
 
@@ -107,4 +107,4 @@ If you find this pipeline to be useful for your research, please consider citing
 	year={2026}
 }
 ```
-#### The idea and leadership of Dr. Ignatov
+#### The idea and leadership of Dr. D. Ignatov
